@@ -9,10 +9,10 @@ The application fetches live product data from the DummyJSON Products API throug
 # Live Demo
 
 Frontend (Vercel):  
-Add your deployed Vercel link here
+https://product-dashboard-sigma-lilac.vercel.app
 
 Backend API (Google Apps Script):  
-Add your Apps Script Web App URL here
+https://script.google.com/macros/s/AKfycbzW2RBGWrQumCgEFKqMqAafpaMWAB7G1umFCtDOx88BE0Oy7l6YW92a8OSwFAVyO8EoQg/exec
 
 ---
 
